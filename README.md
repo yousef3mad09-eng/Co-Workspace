@@ -61,6 +61,17 @@ mvn exec:java -Dexec.mainClass=org.example.Main
 The scenarios drive a real browser against https://co-workspace.tech, so the machine needs a browser and a
 working admin account for the application.
 
+## Deliverables
+
+The full submission package is in [`docs/`](docs/):
+
+| File | What it is |
+| --- | --- |
+| `docs/Co-Workspace-Project-Video.mp4` | 3-minute demonstration video, 1080p, narrated walkthrough of both scenarios |
+| `docs/Co-Workspace-Booklet.pdf` | Project booklet, 33 pages, seven chapters |
+| `docs/Co-Workspace-Presentation.pdf` | Presentation deck, 13 slides |
+| `docs/Co-Workspace-Infographic.png` | One-page project infographic, 16:9 |
+
 ## Documentation
 
 The manual test cases, the API tests and the defect log are in the project booklet and in the team's
