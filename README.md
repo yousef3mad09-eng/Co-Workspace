@@ -52,11 +52,7 @@ name, the session status, the session fee, the tax, the invoice total and the pa
 mvn clean install
 ```
 
-3. Run the scenarios:
-
-```
-mvn exec:java -Dexec.mainClass=org.example.Main
-```
+3. Run the scenarios: open the project in IntelliJ IDEA and run `org.example.Main`.
 
 The scenarios drive a real browser against https://co-workspace.tech, so the machine needs a browser and a
 working admin account for the application.
