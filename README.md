@@ -67,6 +67,7 @@ The full submission package is in [`docs/`](docs/):
 | `docs/Co-Workspace-Booklet.pdf` | Project booklet, 33 pages, seven chapters |
 | `docs/Co-Workspace-Presentation.pdf` | Presentation deck, 13 slides |
 | `docs/Co-Workspace-Infographic.png` | One-page project infographic, 16:9 |
+| `docs/Co-Workspace-Test-Cases.xlsx` | Manual and API test-case workbook, with the recorded defects |
 
 ## Documentation
 
