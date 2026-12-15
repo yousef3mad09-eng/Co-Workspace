@@ -1,3 +1,4 @@
+
 package org.example.scenario1;
 
 import org.openqa.selenium.By;
